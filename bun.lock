@@ -24,9 +24,9 @@
         "@astrojs/markdown-remark": "^7.3.0",
         "@astrojs/mdx": "^8.0.0",
         "@astrojs/sitemap": "^3.7.3",
-        "@fontsource/poppins": "^5.2.7",
-        "@fontsource/raleway": "^5.2.8",
-        "@fontsource/roboto": "^5.2.9",
+        "@fontsource/poppins": "^6.0.0",
+        "@fontsource/raleway": "^6.0.0",
+        "@fontsource/roboto": "^6.0.0",
         "@iconify-json/academicons": "^1.2.4",
         "@iconify-json/bi": "^1.2.7",
         "@unocss/astro": "~66.14.0",
@@ -60,9 +60,9 @@
         "@astrojs/check": "^0.9.6",
         "@astrojs/mdx": "^8.0.0",
         "@astrojs/sitemap": "^3.7.3",
-        "@fontsource/poppins": "^5.2.7",
-        "@fontsource/raleway": "^5.2.8",
-        "@fontsource/roboto": "^5.2.9",
+        "@fontsource/poppins": "^6.0.0",
+        "@fontsource/raleway": "^6.0.0",
+        "@fontsource/roboto": "^6.0.0",
         "@iconify-json/academicons": "^1.2.4",
         "@iconify-json/bi": "^1.2.7",
         "astro": "~7.4.0",
@@ -226,11 +226,11 @@
 
     "@expressive-code/plugin-text-markers": ["@expressive-code/plugin-text-markers@0.44.3", "", { "dependencies": { "@expressive-code/core": "^0.44.3" } }, "sha512-4Ae2xRSDV5kdWPsi40xWbOtoihbzM0zLVjQKkDAnD5KzFXl+6/kd+VhuWOlTRVaJ5cqGk++vCbAaf0MR1XbZlw=="],
 
-    "@fontsource/poppins": ["@fontsource/poppins@5.3.0", "", {}, "sha512-cms1nM7U6SN8epIV1WMVOV8VsA645aSm3wHfzIQnkk188U341ThbJGSl2Sv54V29gnDbT2arMPfLzvVIIVCceQ=="],
+    "@fontsource/poppins": ["@fontsource/poppins@6.0.0", "", {}, "sha512-H1aENz9cCd0b5L5S/wFGo7/kyFzX0JpJ4jwjw3xpVstzbIKjnpgZ4oRmVx0ALn57+0OvrHq+0zf4e14ZiCO9TA=="],
 
-    "@fontsource/raleway": ["@fontsource/raleway@5.3.0", "", {}, "sha512-BTWr1I14Ji0DWpS/KCIq/CXcvxXWgMO73gynWpbYv7A5wlPhLevozgRmdPJvZmUf0fhH+Lju+F4nigJ6Ums24A=="],
+    "@fontsource/raleway": ["@fontsource/raleway@6.0.1", "", {}, "sha512-MBWY7irkQSYoeTfQUMRkbOE5f9Z20w/99kIYJPrZNJ/1k5V7o1UUCxMHGyiGQ5LusNlXudzfnYu3IrTVM51O6g=="],
 
-    "@fontsource/roboto": ["@fontsource/roboto@5.3.0", "", {}, "sha512-BapRJOWYP+LZ21zp+wBQjfpPYKRoxc4LspJ/RLuI+HSMBD5u/X4O+ESDrSvEqDSy0rAl7GwBJ+09mdc16cVQ1Q=="],
+    "@fontsource/roboto": ["@fontsource/roboto@6.0.1", "", {}, "sha512-vdcvuq21Y9QqxGDDIbS/vMvTO/XtuaTmDawxeHVno6xX2gTKclNu6JFJZchD+PIgaja1Gh+LUezJVy9A0xLAZA=="],
 
     "@iconify-json/academicons": ["@iconify-json/academicons@1.2.4", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-rYCV0AzKJjFwweoZmYymS3YUnke35UpqLC/6x59T96SnfD+vvi3eBjqs24RVIR10PJnANF+GhuliIFb2t9EaFw=="],
 
